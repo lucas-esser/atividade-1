@@ -12,7 +12,7 @@ export default function Exercicio5() {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.titulo}>Exercício 5 - Controle de vagas</Text>
+      <Text style={styles.titulo}>Exercício 1 - Controle de vagas</Text>
       <Text style={styles.texto}>Vagas disponíveis: {vagas}</Text>
       {vagas === 0 && <Text style={styles.mensagem}>Turma lotada</Text>}
       <Button title="Reservar vaga" onPress={reservarVaga} disabled={vagas === 0} />

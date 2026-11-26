@@ -7,7 +7,7 @@ export default function Exercicio6() {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.titulo}>Exercício 6 - Confirmação de senha</Text>
+      <Text style={styles.titulo}>Exercício 2 - Confirmação de senha</Text>
       <Text style={styles.rotulo}>Senha</Text>
       <TextInput
         value={senha}

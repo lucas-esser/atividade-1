@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "MINDFUL-PASSWORDS",
-    "slug": "MINDFUL-PASSWORDS",
+    "slug": "mindful-passwords",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
